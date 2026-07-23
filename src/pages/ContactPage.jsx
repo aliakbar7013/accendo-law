@@ -1,7 +1,7 @@
 import React from 'react';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import Layout from '@/components/Layout';
-import ContactForm from '@/components/ContactForm';
+// import ContactForm from '@/components/ContactForm';
 import { PageHero, SectionHeading, Reveal } from '@/components/shared';
 import { FIRM, IMAGES } from '@/data/site';
 
@@ -16,7 +16,7 @@ export default function ContactPage() {
             <SectionHeading eyebrow="Get in Touch" title="Book a consultation" subtitle="Complete the form and a member of our team will be in touch shortly." />
             <div className="mt-8 space-y-5">
               {[
-                { icon: MapPin, label: 'Office', value: FIRM.address },
+                // { icon: MapPin, label: 'Office', value: FIRM.address },
                 { icon: Phone, label: 'Phone', value: FIRM.phone, href: FIRM.phoneHref },
                 { icon: Mail, label: 'Email', value: FIRM.email, href: `mailto:${FIRM.email}` },
               ].map((c) => (
@@ -38,22 +38,22 @@ export default function ContactPage() {
             </div>
           </Reveal>
 
-          <Reveal delay={100}>
+          {/* <Reveal delay={100}>
             <div className="rounded-3xl bg-white p-6 shadow-xl shadow-navy/5 ring-1 ring-border sm:p-8">
               <ContactForm />
             </div>
-          </Reveal>
+          </Reveal> */}
         </div>
       </section>
 
       <section className="pb-20">
         <div className="mx-auto max-w-7xl px-6">
           <div className="overflow-hidden rounded-3xl border border-border">
-            <iframe
+            {/* <iframe
               title="Accendo Law location"
               src="https://www.openstreetmap.org/export/embed.html?bbox=-0.092%2C51.516%2C-0.082%2C51.521&layer=mapnik&marker=51.5185%2C-0.087"
               className="h-[400px] w-full border-0" loading="lazy"
-            />
+            /> */}
           </div>
         </div>
       </section>

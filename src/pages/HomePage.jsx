@@ -37,12 +37,12 @@ export default function HomePage() {
       {/* Trust */}
       <section className="border-b border-border bg-white">
         <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-border md:grid-cols-5 md:divide-y-0">
-          {STATS.map((s, i) => (
+          {/* {STATS.map((s, i) => (
             <Reveal key={s.label} delay={i * 80} className="flex flex-col items-center px-4 py-8 text-center">
               <span className="font-display text-3xl font-bold text-navy md:text-4xl">{s.value}</span>
               <span className="mt-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">{s.label}</span>
             </Reveal>
-          ))}
+          ))} */}
         </div>
       </section>
 
@@ -137,7 +137,7 @@ export default function HomePage() {
       </section>
 
       {/* Team */}
-      <section className="py-20 md:py-28">
+      {/* <section className="py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeading eyebrow="Our Team" title="Meet the people behind your case" />
@@ -161,9 +161,9 @@ export default function HomePage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
-      <Testimonials />
+      {/* <Testimonials /> */}
 
       {/* FAQ */}
       <section className="py-20 md:py-28">
@@ -220,11 +220,11 @@ export default function HomePage() {
               <p><a href={`mailto:${FIRM.email}`} className="hover:text-gold">{FIRM.email}</a></p>
             </div>
           </Reveal>
-          <Reveal delay={100}>
+          {/* <Reveal delay={100}>
             <div className="rounded-3xl bg-white p-6 shadow-xl shadow-navy/5 ring-1 ring-border sm:p-8">
               <ContactForm />
             </div>
-          </Reveal>
+          </Reveal> */}
         </div>
       </section>
     </Layout>

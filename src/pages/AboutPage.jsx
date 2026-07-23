@@ -34,9 +34,9 @@ export default function AboutPage() {
 
       <section className="border-y border-border bg-secondary py-16">
         <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-6 text-center md:grid-cols-4">
-          {STATS.slice(0, 4).map((s) => (
+          {/* {STATS.slice(0, 4).map((s) => (
             <Reveal key={s.label}><p className="font-display text-4xl font-bold text-navy">{s.value}</p><p className="mt-1 text-sm text-muted-foreground">{s.label}</p></Reveal>
-          ))}
+          ))} */}
         </div>
       </section>
 
@@ -57,7 +57,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <Testimonials />
+      {/* <Testimonials /> */}
       <ConsultationBand />
     </Layout>
   );

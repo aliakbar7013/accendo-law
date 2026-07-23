@@ -52,11 +52,11 @@ export default function Footer() {
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-wider text-white">Get in Touch</h4>
             <ul className="mt-4 space-y-3 text-sm">
-              <li className="flex gap-3"><MapPin className="h-4 w-4 flex-shrink-0 text-gold" />{FIRM.address}</li>
+              {/* <li className="flex gap-3"><MapPin className="h-4 w-4 flex-shrink-0 text-gold" />{FIRM.address}</li> */}
               <li className="flex gap-3"><Phone className="h-4 w-4 flex-shrink-0 text-gold" /><a href={FIRM.phoneHref} className="hover:text-gold">{FIRM.phone}</a></li>
               <li className="flex gap-3"><Mail className="h-4 w-4 flex-shrink-0 text-gold" /><a href={`mailto:${FIRM.email}`} className="hover:text-gold">{FIRM.email}</a></li>
             </ul>
-            <form
+            {/* <form
               onSubmit={(e) => { e.preventDefault(); if (email) setDone(true); }}
               className="mt-5"
             >
@@ -75,7 +75,7 @@ export default function Footer() {
                   </button>
                 </div>
               )}
-            </form>
+            </form> */}
           </div>
         </div>
       </div>
